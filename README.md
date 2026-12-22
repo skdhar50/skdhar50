@@ -44,6 +44,17 @@ Fill in 2 or 3 projects, then delete the comment markers around this section.
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,figma,netlify,heroku" alt="Git, GitHub, Linux, Figma, Netlify, Heroku" />
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=skdhar50&theme=tokyonight" alt="Sanjoy's GitHub stats: stars, commits, pull requests and issues" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=skdhar50&theme=tokyonight&exclude=html" alt="Sanjoy's top languages by repository" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=skdhar50&theme=tokyonight&hide_border=true&hide_current_streak=true" alt="Sanjoy's total GitHub contributions and longest streak" />
+</p>
+
 ## Get in Touch
 
 The best ways to reach me are [email](mailto:skdhar50@gmail.com) and [LinkedIn](https://www.linkedin.com/in/sanjoy-kumar-dhar-5a1004226/).
