@@ -30,7 +30,7 @@ Fill in 2 or 3 projects, then delete the comment markers around this section.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,php,c,cpp,html,css" alt="JavaScript, PHP, C, C++, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=js,php,c,cpp,html,css" alt="JavaScript, PHP, C, C++" />
 
 **Front end**
 
